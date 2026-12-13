@@ -1,9 +1,9 @@
 {
-  "current": "1.0.1",
-  "latest": "1.0.0",
-  "notes": "首版發行",
+  "current": "1.0.0",
+  "latest": "1.0.1",
+  "notes": "測試熱更新",
   "url": "https://raw.githubusercontent.com/inmindcik05-cloud/XGuard/main/version.json",
   "sha256": "",
   "checkedAt": "",
-  "available": false
+  "available": true
 }
